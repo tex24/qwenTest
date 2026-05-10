@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurelia | Gioielleria di Lusso</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">AURELIA</span>
+                <span class="logo-subtitle">Gioielleria</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#collezioni" class="nav-link">Collezioni</a></li>
+                <li><a href="#chi-siamo" class="nav-link">Chi Siamo</a></li>
+                <li><a href="#contatti" class="nav-link">Contatti</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle animate-on-scroll">Eccellenza Italiana dal 1952</p>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="title-line">Gioielli che</span>
+                <span class="title-line gold-text">Raccontano la Tua Storia</span>
+            </h1>
+            <p class="hero-description animate-on-scroll">Ogni creazione è un capolavoro unico, nato dalla fusione tra tradizione artigiana e design contemporaneo.</p>
+            <a href="#collezioni" class="btn-primary animate-on-scroll">Scopri le Collezioni</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scorri</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections" id="collezioni">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-subtitle">Le Nostre Creazioni</span>
+                <h2 class="section-title">Collezioni Esclusive</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="collections-grid">
+                <div class="collection-card animate-on-scroll" data-delay="0">
+                    <div class="collection-image">
+                        <div class="image-placeholder gradient-1"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Anelli di Fidanzamento</h3>
+                        <p>Diamanti certificati e design senza tempo</p>
+                        <a href="#" class="collection-link">Esplora <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <div class="collection-card animate-on-scroll" data-delay="100">
+                    <div class="collection-image">
+                        <div class="image-placeholder gradient-2"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Collane Preziose</h3>
+                        <p>Oro 18k e pietre preziose selezionate</p>
+                        <a href="#" class="collection-link">Esplora <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <div class="collection-card animate-on-scroll" data-delay="200">
+                    <div class="collection-image">
+                        <div class="image-placeholder gradient-3"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Orecchini Eleganti</h3>
+                        <p>Raffinatezza e luce in ogni dettaglio</p>
+                        <a href="#" class="collection-link">Esplora <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <div class="collection-card animate-on-scroll" data-delay="300">
+                    <div class="collection-image">
+                        <div class="image-placeholder gradient-4"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Bracciali Esclusivi</h3>
+                        <p>Design contemporaneo e tradizione orafa</p>
+                        <a href="#" class="collection-link">Esplora <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="chi-siamo">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <span class="section-subtitle">La Nostra Storia</span>
+                    <h2 class="section-title">Sette Decadi di Eccellenza</h2>
+                    <div class="section-divider left"></div>
+                    <p class="about-text">
+                        Dal 1952, Aurelia rappresenta l'eccellenza dell'oreficeria italiana. 
+                        Ogni gioiello nasce dalle sapienti mani dei nostri maestri orafi, 
+                        che tramandano tecniche secolari unite a una visione contemporanea del lusso.
+                    </p>
+                    <p class="about-text">
+                        Selezioniamo solo i materiali più pregiati: diamanti certificati, 
+                        oro 18k, pietre preziose di origine etica. Perché crediamo che 
+                        la vera bellezza risieda nella qualità e nella trasparenza.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">70+</span>
+                            <span class="stat-label">Anni di Storia</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15k+</span>
+                            <span class="stat-label">Gioielli Creati</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Fatto a Mano</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image animate-on-scroll" data-delay="200">
+                    <div class="image-placeholder gradient-about"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-subtitle">Servizi Esclusivi</span>
+                <h2 class="section-title">Esperienze Uniche</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll" data-delay="0">
+                    <div class="service-icon">✦</div>
+                    <h3>Personalizzazione</h3>
+                    <p>Crea il gioiello dei tuoi sogni con il nostro servizio bespoke</p>
+                </div>
+                <div class="service-card animate-on-scroll" data-delay="100">
+                    <div class="service-icon">◈</div>
+                    <h3>Manutenzione</h3>
+                    <p>Assistenza completa per mantenere i tuoi gioielli perfetti</p>
+                </div>
+                <div class="service-card animate-on-scroll" data-delay="200">
+                    <div class="service-icon">❖</div>
+                    <h3>Consulenza</h3>
+                    <p>Esperti dedicati per guidarti nella scelta perfetta</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contatti">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <span class="section-subtitle">Vieni a Trovarci</span>
+                    <h2 class="section-title">Contattaci</h2>
+                    <div class="section-divider left"></div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h4>Visita il Nostro Showroom</h4>
+                                <p>Via Montenapoleone, 12<br>20121 Milano MI</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <h4>Telefono</h4>
+                                <p>+39 02 1234 5678</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@aurelia-gioielli.it</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🕐</span>
+                            <div>
+                                <h4>Orari</h4>
+                                <p>Lun - Sab: 10:00 - 19:00<br>Domenica: Su appuntamento</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper animate-on-scroll" data-delay="200">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Nome Completo</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone">
+                            <label for="phone">Telefono</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required></textarea>
+                            <label for="message">Messaggio</label>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">Invia Richiesta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">AURELIA</span>
+                    <p>Gioielleria di lusso dal 1952</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Termini e Condizioni</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Pinterest">PT</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aurelia Gioielleria. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
